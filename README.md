@@ -82,7 +82,7 @@ const Shubham = {
 
 <h2 align="center">🚀 Featured Systems &amp; Projects</h2>
 
-### 🤖 [Kairo — Secure Autonomous AI Coding Agent](https://github.com/Shubham-dev-stack)
+### 🤖 [Kairo — Secure Autonomous AI Coding Agent](https://github.com/Shubham-dev-stack/kairo)
 > <span style="color:#EF93C4;">**Security:**</span> `Zero-Trust Docker Sandbox` &nbsp;|&nbsp; <span style="color:#EF93C4;">**Latency:**</span> `Sub-15ms Host Proxy` &nbsp;|&nbsp; <span style="color:#EF93C4;">**Queue:**</span> `BullMQ & Redis`
 
 - Distributed autonomous AI software engineering platform executing complex multi-file codebase tasks.
@@ -93,7 +93,7 @@ const Shubham = {
 
 <br/>
 
-### 🛡️ [CipherScope — Predictive Attack Intelligence](https://github.com/Shubham-dev-stack)
+### 🛡️ CipherScope — Predictive Attack Intelligence
 > <span style="color:#EF93C4;">**Domain:**</span> `Threat Intelligence` &nbsp;|&nbsp; <span style="color:#EF93C4;">**ML:**</span> `Unsupervised Anomaly Detection` &nbsp;|&nbsp; <span style="color:#EF93C4;">**Telemetry:**</span> `Network PCAP Analysis`
 
 - Predictive threat intelligence pipeline analyzing raw network traffic telemetry and server access logs.
@@ -104,7 +104,7 @@ const Shubham = {
 
 <br/>
 
-### 🛰️ [AeroGrid OS — Real-Time Spatial Mission Control](https://github.com/Shubham-dev-stack)
+### 🛰️ [AeroGrid OS — Real-Time Spatial Mission Control](https://github.com/Shubham-dev-stack/AeroGrid-OS)
 > <span style="color:#EF93C4;">**Visualization:**</span> `60FPS Three.js / WebGL` &nbsp;|&nbsp; <span style="color:#EF93C4;">**Streaming:**</span> `10 Hz Low-Latency Telemetry`
 
 - High-throughput 3D spatial mission control platform for autonomous drone swarms and satellite constellations.
@@ -114,7 +114,7 @@ const Shubham = {
 
 <br/>
 
-### 🔬 [Open Source Systems &amp; AgriPack AI](https://github.com/Shubham-dev-stack)
+### 🔬 [Open Source Systems &amp; AgriPack AI](https://github.com/Shubham-dev-stack/Food-Packaging-AI)
 > <span style="color:#EF93C4;">**SIH 2026:**</span> `91.4% Validation Accuracy` &nbsp;|&nbsp; <span style="color:#EF93C4;">**Systems:**</span> `Windows CRT & POSIX CI Stability`
 
 - **AgriPack AI (SIH 2026):** Deep learning multi-output regression models predicting food-packaging degradation curves with **91.4% validation accuracy**, served via asynchronous REST endpoints.
